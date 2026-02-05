@@ -1,0 +1,8 @@
+https://www.baeldung.com/java-http-request#bd-creating-a-request
+https://medium.com/@swiftproxy/writing-efficient-http-requests-in-java-for-api-integration-fff8033ee374
+https://quarkus.io/guides/rest-json
+https://stackoverflow.com/questions/2591098/how-to-parse-json-in-java
+https://quarkus.io/guides/rest
+https://stephennimmo.com/2025/01/31/rest-api-error-modeling-with-quarkus/
+https://blogs.oracle.com/javamagazine/java-json-serialization-jackson/
+https://docs.gradle.org/9.3.1/userguide/configuration_cache_enabling.html
