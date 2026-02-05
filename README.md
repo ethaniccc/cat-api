@@ -35,3 +35,23 @@ Running the application:
 ```bash
 java -jar build/quarkus-app/quarkus-run.jar
 ```
+
+## Testing the Random Cat Endpoint
+
+With the application running, you can test the random cat endpoint:
+
+```bash
+curl http://localhost:8080/api/cats/random
+```
+
+This returns a JSON response with a URL to a random cat image:
+
+```json
+{"url":"https://cataas.com/cat/wTupgyHVWA0JR9in?position=center"}
+```
+
+If the upstream service is unavailable, you'll receive an error response:
+
+```json
+{"error":"failed to get random image data, try again later"}
+```
